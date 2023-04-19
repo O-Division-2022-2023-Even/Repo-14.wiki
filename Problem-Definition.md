@@ -1,1 +1,3 @@
 # Self Balancing Bot
+
+### The objective of this project is to develop a self-stabilizing bot that can maintain its balance and stability in dynamic environments. The bot must be able to navigate through challenging terrains and disturbances while remaining upright and should be capable of recovering quickly from falls. In order to make the bot practical and suitable for various applications, it is important to take into account factors such as reliability, robustness, size, weight, power consumption, and cost. The proposed bot will rely on a combination of sensors, actuators, and control algorithms to maintain its balance without external input or control.
