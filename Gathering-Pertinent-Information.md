@@ -1,6 +1,6 @@
 |SL. No| Electronic components |Mechanical components| Mechanism/working principle identified| Links|
 |------|-----------------------|---------------------|---------------------------------------|------|
-|1|DC motor| Wheels| Inverted pendulum| https://youtu.be/emMIrdz4tCY|
+|1|DC motor| Wheels| 
 |2|Ultrasonic sensor|MG955 servo motor|
 |3|MPU6050 Sensor| (2 sets) Servo mount Bracket|
 |4|Jumper wires| 4xNuts|
