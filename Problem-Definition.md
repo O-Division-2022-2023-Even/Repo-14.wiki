@@ -1,3 +1,0 @@
-# Self Balancing Bot
-
-###      Design and develop a stable, balanced bot that can traverse challenging terrains, cope with disturbances, and recover quickly from falls. The bot must be compact, reliable, and powerful enough to withstand impacts and disturbances while being aesthetically pleasing and energy-efficient. It should use accurate sensing systems, an actuator system, and control algorithms to adjust movements and maintain balance. The bot must have a platform for placing objects, use eco-friendly materials, be wifi remote-controlled, and have a 3-year battery life. It should be cost-effective and compatible with microcontrollers or embedded systems for real-time operation and use an ultrasonic sensor to evaluate and navigate the terrain.
