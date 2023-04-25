@@ -1,3 +1,4 @@
+
 |SL. No| Electronic components |Mechanism/working principle identified| Mechanical components| Mechanism/working principle identified| Links|
 |------|-----------------------|--------------------------------------|---------------------|---------------------------------------|------|
 |1|ON/OFF Switch| | 4xBolts| -| video of the self balancing bot https://youtu.be/7X7VwivLmMY|
@@ -8,3 +9,6 @@
 |6|9v battery||DC Motor| DC motors work on the principle of Lorentz force, where a current-carrying conductor placed in a magnetic field experience a force that generates rotational motion.|
 |7|USB cable for arduino uno| A USB cable for Arduino Uno is used to provide a serial communication link between the Uno board and a computer, enabling the transfer of data and power between the two devices.|
 |8| 9V Battery clip connector| A battery clip connector is a mechanism that uses a metal spring to connect a battery's positive and negative terminals to an electronic device, allowing the device to be powered by the battery.|
+
+![Screenshot 2023-04-25 072241](https://user-images.githubusercontent.com/130469474/234155798-02ad7196-e663-4aee-b552-e21676912cf0.png)
+
