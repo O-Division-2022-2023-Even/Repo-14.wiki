@@ -10,5 +10,7 @@
 |7|USB cable for arduino uno| A USB cable for Arduino Uno is used to provide a serial communication link between the Uno board and a computer, enabling the transfer of data and power between the two devices.|
 |8| 9V Battery clip connector| A battery clip connector is a mechanism that uses a metal spring to connect a battery's positive and negative terminals to an electronic device, allowing the device to be powered by the battery.|
 
-![Screenshot 2023-04-25 072241](https://user-images.githubusercontent.com/130469474/234155798-02ad7196-e663-4aee-b552-e21676912cf0.png)
 
+
+
+![Screenshot 2023-04-27 153737](https://user-images.githubusercontent.com/130469474/234831972-5887cd62-5ed7-4412-95cd-cf1ce3d494a7.png)
